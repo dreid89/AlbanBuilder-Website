@@ -1,0 +1,73 @@
+<!--Footer-->
+<div>
+    <style>
+        .footer {
+            position: sticky;
+            bottom: 0;
+            padding-bottom: calc(0.5 * env(safe-area-inset-bottom));
+            z-index: 1000;
+            background-color: rgba(11,38,33,1);
+            width: 100%;
+            flex-wrap: nowrap;
+        }
+        #footer[collapsed="true"] .contact-text{
+            display:none;
+        }
+        #footer[collapsed="false"] .contact-text{
+            display:block;
+        }
+    </style>
+    <div class="footer" collapsed="false">
+        <div class="contact"  style="place-content: space-between; padding: 0 10%;">
+            <div class="contact-item">
+                <a href="tel:+15084399197">
+                    <svg width="32" height="32" fill="#FFFFFF" viewBox="0 0 256 256">
+                        <use href="#phone"/>
+                    </svg>
+<!--                    <strong>PHONE:</strong>-->
+                    <span class="contact-text">+1 (508) 439-9197</span>
+                </a>
+            </div>
+            <div class="divider"></div>
+            <div class="contact-item">
+                <a href="mailto:info@albanbuilder.com">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF" viewBox="0 0 256 256">
+                        <use href="#email"/>
+                    </svg>
+<!--                    <strong>EMAIL:</strong>-->
+                    <span class="contact-text">info@albanbuilder.com</span>
+                </a>
+            </div>
+            <div class="divider"></div>
+            <div class="contact-item">
+                <a href="mailto:info@albanbuilder.com">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF" viewBox="0 0 256 256">
+                        <use href="#calculator">
+                    </svg>
+                    <span class="contact-text">Request Quote</span>
+                </a>
+            </div>
+            <div class="divider"></div>
+            <div class="contact-item">
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF" viewBox="0 0 256 256">
+                        <use href="#clock">
+                    </svg>
+<!--                    <strong>HOURS:</strong>-->
+                    <span class="contact-text">MON-FRI: 8:00 AM – 6:00 PM</span>
+                </a>
+            </div>
+            <div class="divider"></div>
+            <div class="contact-item">
+                <a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF" viewBox="0 0 256 256">
+                        <use href="#location">
+                    </svg>
+<!--                    <strong>SERVICE AREA:</strong>-->
+                    <span class="contact-text">Central MA & Greater Boston Area</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!--End Footer-->

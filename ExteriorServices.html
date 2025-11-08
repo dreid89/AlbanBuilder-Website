@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+        <!--        <meta http-equiv="refresh" content="0; url=home.html">-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+        <meta name="theme-color" content="#0b2621"/>
+        <title>Alban Building - Home</title>
+        <!--Scripts-->
+        <script src="sources/app.js"> </script>
+        <!--        <script src="sources/slider.js" defer> </script>-->
+        <script src="sources/carousel.js"defer></script>
+        <script>
+            fetch("header.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("header").innerHTML = data);
+            
+            fetch("navbar.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("navbar").innerHTML = data);
+            
+            fetch("banner.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("banner").innerHTML = data);
+            
+            fetch("footer.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("footer").innerHTML = data);
+            
+            fetch("symbols.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("symbols").innerHTML = data);
+            
+            fetch("get-started.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("get-started").innerHTML = data);
+        </script>
+        <!--End Scripts-->
+        <!--Local Styles-->
+        <link rel="icon" href="resources/Alban-Favicon.png" type="image/icon type"/>
+        <link rel="stylesheet" href="styles/style.css"/>
+        <link rel="stylesheet" href="styles/slider.css"/>
+        <!--End Local Styles-->
+        <!--Imported Styles-->
+        <link href="https://fonts.googleapis.com/css2?family=Baskervville&display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+            <!--End Imported Styles-->
+    </head>
+    <body>
+        <!--Symbols-->
+        <div id="symbols"></div>
+        <!--End Symbols-->
+        <!--Banner-->
+        <div id="banner"></div>
+        <!--End Banner-->
+        <!--Header and Navigation-->
+        <header class="header" style="justify-content:space-between; padding-inline:8%;">
+            <div id="header">
+            </div>
+            <nav id="navbar">
+            </nav>
+        </header>
+        <!--End Header and Navigation-->
+        
+        <main>
+            <!--Title Bar-->
+            <div style="height: 200px; width:100%; background:linear-gradient(to bottom, rgba(40,56,43,.2) 0%, var(--dark-green) 85%, var(--dark-green) 100%), url('resources/Exterior-Title-Bar-min.jpg');background-size:cover; background-repeat:no-repeat;color:white;text-align:center;font-size:2rem;justify-content:center;align-items:center;">
+                <div style="margin:0 5%;">
+                    Exterior Building & Remodeling Services
+                </div>
+            </div>
+            <div style="background:var(--green); padding:5%;">
+                <div style="color:white;text-align:center;margin:0 5%;">
+                    At Alban Building & Remodeling, Inc. we pride ourselves on delivering quality results
+                    <div style="display:none;">
+                        with each of our home services. From small repairs to custom decks and railings, our team works with you to find the best solution for your home
+                    </div>
+                    . View all of our exterior services and contact us today to request an estimate on your next project.
+                </div>
+            </div>
+            <!--End Title Bar-->
+            <section>
+                <div class="section-image" style="margin: 5% 5%;height:100px; background-size:contain; background-repeat:no-repeat;background:url('resources/Decks-Building-Caro-9-min.jpg'); background-position:50% 20%;">
+                </div>
+                <div style="display:flex; margin:5%;">
+                    <div class="section-name">
+                        Decks & Railings
+                        <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;"></div>
+                    </div>
+                </div>
+                <div class="section-description" style="display:block;margin:5%;font-size:1.2rem;">
+                    Building a new custom deck can add value and utility to your property. Our team of expert craftsmen can ensure that your new investment will be built to last for years. We offer beautiful decks, ranging from composite to exotic hardwood, designed to complement your existing home and expand your space for entertaining and family bonding.
+                    <ul style="display:grid; grid-template-columns:repeat(auto-fit, minmax(50%, 100%));margin:5%;font-size:1.2rem;list-style-position:inside;">
+                        <li>Custom Builds</li>
+                        <li>Modifications to Existing Structures</li>
+                        <li>Composite Railings and Decking</li>
+                        <li>Exotic Hardwoods</li>
+                    </ul>
+                </div>
+                <button class="request-quote" style="max-width:60%; background-color:rgba(66,97,69,1); color: white; padding: 1.5% 5%; border: none; border-radius: .2rem; cursor: pointer; margin: 0 auto; margin-top: 1vw; font-size: clamp(.75rem, 1vw, 32rem); 
+                           font-family: 'Karla'; 
+                           text-transform: uppercase; font-weight: 600; 
+                           flex-wrap: no-wrap;">
+                           Request An Estimate
+                </button>
+                <!-- Slideshow container -->
+                <div class="section-slideshow slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 14</div>
+                        <img src="resources/Decks-Building-Caro-1-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 14</div>
+                        <img src="resources/Decks-Building-Caro-2-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 14</div>
+                        <img src="resources/Decks-Building-Caro-3-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 14</div>
+                        <img src="resources/Decks-Building-Caro-4-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">5 / 14</div>
+                        <img src="resources/Deck-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">6 / 14</div>
+                        <img src="resources/Decks-Building-Caro-5-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">7 / 14</div>
+                        <img src="resources/Decks-Building-Caro-6-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">8 / 14</div>
+                        <img src="resources/Decks-Building-Caro-7-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">9 / 14</div>
+                        <img src="resources/Decks-Building-Caro-8-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">10 / 14</div>
+                        <img src="resources/Decks-Building-Caro-10-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">11 / 14</div>
+                        <img src="resources/Decks-Building-Caro-11-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">12 / 14</div>
+                        <img src="resources/Decks-Building-Caro-12-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">13 / 14</div>
+                        <img src="resources/Decks-Building-Caro-13-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">14 / 14</div>
+                        <img src="resources/Decks-Building-Services-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <span class="dot" onclick="currentSlide(6)"></span>
+                        <span class="dot" onclick="currentSlide(7)"></span>
+                        <span class="dot" onclick="currentSlide(8)"></span>
+                        <span class="dot" onclick="currentSlide(9)"></span>
+                        <span class="dot" onclick="currentSlide(10)"></span>
+                        <span class="dot" onclick="currentSlide(11)"></span>
+                        <span class="dot" onclick="currentSlide(12)"></span>
+                        <span class="dot" onclick="currentSlide(13)"></span>
+                        <span class="dot" onclick="currentSlide(14)"></span>
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            <section>
+                <div class="section-image" style="margin: 5% 5%;height:100px; background-size:contain; background-repeat:no-repeat;background:url('resources/Home-Slider-img-5-min.jpg'); background-position:50% 20%;">
+                </div>
+                <div style="display:flex; margin:5%;">
+                    <div class="section-name">
+                        Siding, Doors & Windows
+                        <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;"></div>
+                    </div>
+                </div>
+                <div class="section-description" style="display:block;margin:5%;font-size:1.2rem;">
+                    Our team can completely transform the look of your home and meet your desired aesthetic with our siding, window, and door installations. We work with top suppliers to add value and curb appeal to your home. Each project is completed to our high standard for quality craftsmanship.
+                    <ul style="display:grid; grid-template-columns:repeat(auto-fit, minmax(50%, 100%));margin:5%;font-size:1.2rem;list-style-position:inside;">
+                        <li>Cedar shingles and clapboard or vinyl siding</li>
+                        <li>Classic wood or Vinyl windows</li>
+                        <li>Supplies feature these brands: Anderson©, Harvey© Marvin© , and Pella©</li>
+                    </ul>
+                </div>
+                <button class="request-quote" style="max-width:60%; background-color:rgba(66,97,69,1); color: white; padding: 1.5% 5%; border: none; border-radius: .2rem; cursor: pointer; margin: 0 auto; margin-top: 1vw; font-size: clamp(.75rem, 1vw, 32rem); 
+                           font-family: 'Karla'; 
+                           text-transform: uppercase; font-weight: 600; 
+                           flex-wrap: no-wrap;">
+                           Request An Estimate
+                </button>
+                <!-- Slideshow container -->
+                <div class="section-slideshow slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 9</div>
+                        <img src="resources/Siding-Windows-Doors-Caro-2-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 9</div>
+                        <img src="resources/Siding-Windows-Doors-Caro-7-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 9</div>
+                        <img src="resources/Siding-Windows-Doors-Caro-4-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 9</div>
+                        <img src="resources/Siding-Windows-Doors-Caro-5-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">5 / 9</div>
+                        <img src="resources/Siding-Windows-Doors-Caro-3-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">6 / 9</div>
+                        <img src="resources/Siding-Windows-Doors-Caro-6-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">7 / 9</div>
+                        <img src="resources/Siding-Windows-Doors-Caro-1-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">8 / 9</div>
+                        <img src="resources/Roofing-Siding-Windows-Exterior-img-03.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">9 / 9</div>
+                        <img src="resources/Home-Exterior-img-02-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <span class="dot" onclick="currentSlide(6)"></span>
+                        <span class="dot" onclick="currentSlide(7)"></span>
+                        <span class="dot" onclick="currentSlide(8)"></span>
+                        <span class="dot" onclick="currentSlide(9)"></span>
+                        
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            <section>
+                <div class="section-image" style="margin: 5% 5%;height:100px; background-size:contain; background-repeat:no-repeat;background:url('resources/Home-Exterior-img-05-min.jpg'); background-position:50% 20%;">
+                </div>
+                <div style="display:flex; margin:5%;">
+                    <div class="section-name">
+                        Exterior Painting
+                        <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;"></div>
+                    </div>
+                </div>
+                <div class="section-description" style="display:block;margin:5%;font-size:1.2rem;">
+                    At Alban Building & Remodeling Inc, our exterior painting services can transform your home's style and greatly improve the first impression it makes. From small adjustments and repairs to larger sweeping changes, we'll help you find the best solution for your home.
+                    <ul style="display:grid; grid-template-columns:repeat(auto-fit, minmax(50%, 100%));margin:5%;font-size:1.2rem;list-style-position:inside;">
+                        <li>Exterior Trim Repairs</li>
+                        <li>Siding Repairs</li>
+                        <li>
+                            Thorough Painting
+                            <br/>
+                            Preparation
+                        </li>
+                    </ul>
+                </div>
+                <button class="request-quote" style="max-width:60%; background-color:rgba(66,97,69,1); color: white; padding: 1.5% 5%; border: none; border-radius: .2rem; cursor: pointer; margin: 0 auto; margin-top: 1vw; font-size: clamp(.75rem, 1vw, 32rem); 
+                           font-family: 'Karla'; 
+                           text-transform: uppercase; font-weight: 600; 
+                           flex-wrap: no-wrap;">
+                           Request An Estimate
+                </button>
+                <!-- Slideshow container -->
+                <div class="section-slideshow slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 4</div>
+                        <img src="resources/Exterior-Painting-carousel-img-01-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 4</div>
+                        <img src="resources/Exterior-Painting-carousel-img-02-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 4</div>
+                        <img src="resources/Exterior-Painting-carousel-img-03-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 4</div>
+                        <img src="resources/Home-Exterior-img-03-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            <section>
+                <div class="section-image" style="margin: 5% 5%;height:100px; background-size:contain; background-repeat:no-repeat;background:url('resources/Ice-Dam-Caro-7-min.jpg'); background-position:50% 20%;">
+                </div>
+                <div style="display:flex; margin:5%;">
+                    <div class="section-name">
+                        Ice Dam Repairs
+                        <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;"></div>
+                    </div>
+                </div>
+                <div class="section-description" style="display:block;margin:5%;font-size:1.2rem;">
+                    At Alban Building & Remodeling, Inc, we care deeply about our clients and properly protecting their home against the elements. Our ice dam repair services include rubber membrane installation and spray foam insulation. This prevents leaking and water damage to the structural and aesthetic elements of your home. Call us today to stay on top of this important issue.
+                    <ul style="display:grid; grid-template-columns:repeat(auto-fit, minmax(50%, 100%));margin:5%;font-size:1.2rem;list-style-position:inside;">
+                        <li>Waterproofing</li>
+                        <li>Rubber Membrane</li>
+                        <li>Spray Foam Insulation</li>
+                        <li>Damage Resolution</li>
+                    </ul>
+                </div>
+                <button class="request-quote" style="max-width:60%; background-color:rgba(66,97,69,1); color: white; padding: 1.5% 5%; border: none; border-radius: .2rem; cursor: pointer; margin: 0 auto; margin-top: 1vw; font-size: clamp(.75rem, 1vw, 32rem); 
+                           font-family: 'Karla'; 
+                           text-transform: uppercase; font-weight: 600; 
+                           flex-wrap: no-wrap;">
+                           Request An Estimate
+                </button>
+                <!-- Slideshow container -->
+                <div class="section-slideshow slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 6</div>
+                        <img src="resources/Ice-Dam-Caro-6-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 6</div>
+                        <img src="resources/Ice-Dam-Caro-7-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 6</div>
+                        <img src="resources/Ice-Dam-Caro-1-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 6</div>
+                        <img src="resources/Ice-Dam-Caro-2-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">5 / 6</div>
+                        <img src="resources/Ice-Dam-Caro-3-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">6 / 6</div>
+                        <img src="resources/Ice-Dam-Caro-4-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <span class="dot" onclick="currentSlide(6)"></span>
+                        
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            
+            <!--Get Started-->
+            <section class="get-started" id="get-started"></section>
+            <!--End Get Started-->
+            
+        </main>
+        
+        <!--Footer-->
+        <footer id="footer" class="footer"></footer>
+        <!--End Footer-->
+    </body>
+</html>

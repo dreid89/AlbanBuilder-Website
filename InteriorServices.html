@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+        <!--        <meta http-equiv="refresh" content="0; url=home.html">-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+        <meta name="theme-color" content="#0b2621"/>
+        <title>Alban Building - Interior Services</title>
+        <!--Scripts-->
+        <script src="sources/app.js"> </script>
+        <script src="sources/slider.js" defer> </script>
+        <script src="sources/carousel.js"defer></script>
+        <script>
+            fetch("header.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("header").innerHTML = data);
+            
+            fetch("navbar.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("navbar").innerHTML = data);
+            
+            fetch("banner.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("banner").innerHTML = data);
+            
+            fetch("footer.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("footer").innerHTML = data);
+            
+            fetch("symbols.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("symbols").innerHTML = data);
+            
+            fetch("get-started.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("get-started").innerHTML = data);
+        </script>
+        
+        <!--End Scripts-->
+        <!--Local Styles-->
+        <link rel="icon" href="resources/Alban-Favicon.png" type="image/icon type"/>
+        <link rel="stylesheet" href="styles/style.css"/>
+        <link rel="stylesheet" href="styles/slider.css"/>
+        <!--End Local Styles-->
+        <!--Imported Styles-->
+        <link href="https://fonts.googleapis.com/css2?family=Baskervville&display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+            <!--End Imported Styles-->
+    </head>
+    <body>
+        <!--Symbols-->
+        <div id="symbols"></div>
+        <!--End Symbols-->
+        <!--Banner-->
+        <div id="banner" style="width:100%;position:relative;"></div>
+        <!--End Banner-->
+        <!--Header and Navigation-->
+        <header class="header" style="justify-content:space-between; padding-inline:8%;">
+            <div id="header">
+            </div>
+            <nav id="navbar">
+            </nav>
+        </header>
+        <!--End Header and Navigation-->
+        <main>
+            <div style="height: 200px; width:100%; background:linear-gradient(to bottom, rgba(40,56,43,.2) 0%, var(--dark-green) 85%, var(--dark-green) 100%), url('resources/Home-Slider-img-3-min.jpg');background-size:cover; background-repeat:no-repeat;color:white;text-align:center;font-size:2rem;justify-content:center;align-items:center;">
+                <div style="margin:0 5%;">
+                    Interior Building & Remodeling Services
+                </div>
+            </div>
+            <div style="background:var(--green); padding:5%;">
+                <div style="color:white;text-align:center;margin:0 5%;">
+                    At Alban Building & Remodeling, Inc. we believe that the essence of quality is the relationship between superior design and outstanding workmanship.
+                    <div style="display:none;">
+                        We have earned our reputation for exceptional craftsmanship through decades of hard work, attention to detail, and meaningful client interaction. We always go the extra mile to ensure that the final product exceeds our clients' expectations and we pride ourselves on our results.
+                    </div>
+                    View all of our services and contact us to learn what we can do for you.
+                </div>
+            </div>
+            
+            <section>
+                <div class="section-image" style="margin: 5% 5%;height:100px; background-size:contain; background-repeat:no-repeat;background:url('resources/Kitchens-Baths-Caro-1-B-min.jpg'); background-position:50% 20%;">
+                </div>
+                <div style="display:flex; margin:5%;">
+                    <div class="section-name">
+                        Kitchens & Baths
+                        <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;"></div>
+                    </div>
+                </div>
+                <div class="section-description" style="display:block;margin:5%;font-size:1.2rem;">
+                    At Alban Building & Remodeling, Inc. we consider execution and craftsmanship to be of the utmost importance. Our detail oriented team works meticulously to ensure that your new kitchen or bath remodel is designed to your liking with custom cabinetry built to last for years. We strive for complete customer satisfaction and will work with you to find the best fit for your vision.
+                    <ul style="display:grid; grid-template-columns:repeat(auto-fit, minmax(50%, 100%));margin:5%;font-size:1.2rem;list-style-position:inside;">
+                        <li>Cabinetry</li>
+                        <li>Counters & Islands</li>
+                        <li>Vanities</li>
+                        <li>Built-Ins</li>
+                    </ul>
+                </div>
+                <button class="request-quote" style="max-width:60%; background-color:rgba(66,97,69,1); color: white; padding: 1.5% 5%; border: none; border-radius: .2rem; cursor: pointer; margin: 0 auto; margin-top: 1vw; font-size: clamp(.75rem, 1vw, 32rem); 
+                           font-family: 'Karla'; 
+                           text-transform: uppercase; font-weight: 600; 
+                           flex-wrap: no-wrap;">
+                           Request An Estimate
+                </button>
+                <!-- Slideshow container -->
+                <div class="section-slideshow slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 8</div>
+                        <img src="resources/Kitchens-Baths-Caro-1-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 8</div>
+                        <img src="resources/Kitchens-Baths-Caro-2-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 8</div>
+                        <img src="resources/Kitchens-Baths-Caro-3-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 8</div>
+                        <img src="resources/Kitchens-Baths-Caro-4-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">5 / 8</div>
+                        <img src="resources/Kitchens-Baths-Caro-5-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">6 / 8</div>
+                        <img src="resources/Kitchens-Baths-Caro-6-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">7 / 8</div>
+                        <img src="resources/Kitchens-Baths-Caro-7-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">8 / 8</div>
+                        <img src="resources/Kitchens-Baths-Caro-8-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <span class="dot" onclick="currentSlide(6)"></span>
+                        <span class="dot" onclick="currentSlide(7)"></span>
+                        <span class="dot" onclick="currentSlide(8)"></span>
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            <section>
+                <div>
+                    <h2 style="margin: 0px; text-align: center; line-height: 1; font-size: 32px; color: #fff;">
+                        <strong>
+                            Click & Drag Arrow to See
+                            <br/>
+                            
+                            Before & After
+                        </strong>
+                    </h2>
+                    <!--Slider-->
+                    <div style="display:grid; place-items:center;">
+                        <div class="container">
+                            <div class="image-container">
+                                <img class="slider-image image-before" src="resources/Finished-Basement-Before.jpg" alt="Before Image"/>
+                                <img class="slider-image image-after" src="resources/Finished-Basement-After.jpg" alt="After Image"/>
+                            </div>
+                            <input type="range" min="0" step="1" max="100" value="50" class="slider" aria-label="Percentage of before image shown"/>
+                            <div class="slider-line">
+                            </div>
+                            <div class="slider-button" aria-hidden="true">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M136,40V216a8,8,0,0,1-16,0V40a8,8,0,0,1,16,0ZM96,120H35.31l18.35-18.34A8,8,0,0,0,42.34,90.34l-32,32a8,8,0,0,0,0,11.32l32,32a8,8,0,0,0,11.32-11.32L35.31,136H96a8,8,0,0,0,0-16Zm149.66,2.34-32-32a8,8,0,0,0-11.32,11.32L220.69,120H160a8,8,0,0,0,0,16h60.69l-18.35,18.34a8,8,0,0,0,11.32,11.32l32-32A8,8,0,0,0,245.66,122.34Z"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <!--End Slider-->
+                </div>
+                <div>
+                    Finished Basements
+                </div>
+                <div>
+                    We can work with you to develop your basement into a comfortable and stylish part of your home, effectively doubling your living space and adding to your home's value. From initial framing and build out to floor work, our team is dedicated to executing on your vision for your new finished basement.
+                    <ul style="margin: 0;">
+                        <li>Build Out</li>
+                        <li>Framing</li>
+                        <li>Drop Ceilings</li>
+                        <li>Compatible Flooring</li>
+                    </ul>
+                </div>
+                <div>
+                    Contact Us
+                </div>
+                <!-- Slideshow container -->
+                <div class="slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 5</div>
+                        <img src="resources/Finished-Basements-Caro-1-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 5</div>
+                        <img src="resources/Finished-Basements-Caro-3-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 5</div>
+                        <img src="resources/Finished-Basements-Caro-4-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 5</div>
+                        <img src="resources/FB1A-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">5 / 5</div>
+                        <img src="resources/FB2A.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            <section>
+                <div style="margin: 5% 5%;height:100px; background-size:contain; background-repeat:no-repeat;background:url('resources/Hardwood-Flooring-Services-1-min.jpg'); background-position:50% 20%;">
+                </div>
+                <div style="display:flex; margin:5%;">
+                    <div>
+                        Hardwood Flooring
+                        <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;"></div>
+                    </div>
+                </div>
+                <div>
+                    A properly installed hardwood floor is perfect for any desired style or aesthetic. The Alban Building & Remodeling team uses high quality materials to transform any dated or aging floor into a timeless, elegant part of your home. We'll work with you to find the best fit and install your new floor with precision to ensure lasting results.
+                    <ul style="margin: 0;">
+                        <li>New Floor Installation</li>
+                        <li>Floor Replacements</li>
+                        <li>Unfinished Wood</li>
+                        <li>Pre-Finished Wood</li>
+                    </ul>
+                </div>
+                <div>
+                    Contact Us
+                </div>
+                <!-- Slideshow container -->
+                <div class="slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text Hardwood-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 8</div>
+                        <img src="resources/Hardwood-Flooring-Caro-img-02-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 8</div>
+                        <img src="resources/Hardwood-Flooring-Caro-img-03-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 8</div>
+                        <img src="resources/Hardwood-Flooring-Caro-img-04-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 8</div>
+                        <img src="resources/Hardwood-Flooring-Caro-img-05-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">5 / 8</div>
+                        <img src="resources/Hardwood-Flooring-Caro-img-06-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">6 / 8</div>
+                        <img src="resources/Hardwood-Flooring-Caro-img-07-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">7 / 8</div>
+                        <img src="resources/Hardwood-Flooring-Caro-img-08-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">8 / 8</div>
+                        <img src="resources/Hardwood-Flooring-Services-2-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <span class="dot" onclick="currentSlide(6)"></span>
+                        <span class="dot" onclick="currentSlide(7)"></span>
+                        <span class="dot" onclick="currentSlide(8)"></span>
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            <section>
+                <div style="margin: 5% 5%;height:100px; background-size:contain; background-repeat:no-repeat;background:url('resources/Hardwood-Flooring-Services-1-min.jpg'); background-position:50% 20%;">
+                </div>
+                <div style="display:flex; margin:5%;">
+                    <div>
+                        Finish Trim & Cabinetry
+                        <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;"></div>
+                    </div>
+                </div>
+                <div>
+                    Custom cabinetry and finishing trim are small details that make a world of difference in your home&#8217;s aesthetic, value, and utility. Our expert team can work with you to find the best style of crown molding or baseboards for your home&#8217;s interior. We can even design beautiful built-in cabinetry to further organize your home.
+                    <ul style="margin: 0;">
+                        <li>Crown Molding</li>
+                        <li>Custom Built-Ins</li>
+                        <li>Door/window Casework</li>
+                        <li>Baseboards</li>
+                    </ul>
+                </div>
+                <div>
+                    Contact Us
+                </div>
+                <!-- Slideshow container -->
+                <div class="slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text Hardwood-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 7</div>
+                        <img src="resources/Finish-Trim-Cabinetry-Caro-1-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 7</div>
+                        <img src="resources/Finish-Trim-Cabinetry-Caro-2B-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 7</div>
+                        <img src="resources/Finish-Trim-Cabinetry-Caro-3-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 7</div>
+                        <img src="resources/Finish-Trim-Cabinetry-Caro-5-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">5 / 7</div>
+                        <img src="resources/Finish-Trim-Cabinetry-Caro-6-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">6 / 7</div>
+                        <img src="resources/Finish-Trim-Cabinetry-Caro-7-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">7 / 7</div>
+                        <img src="resources/Finish-Trim-Cabinetry-Caro-8-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <span class="dot" onclick="currentSlide(6)"></span>
+                        <span class="dot" onclick="currentSlide(7)"></span>
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            <section>
+                <div style="margin: 5% 5%;height:100px; background-size:contain; background-repeat:no-repeat;background:url('resources/Interior-Painting-Services-min.jpg'); background-position:50% 20%;">
+                </div>
+                <div style="display:flex; margin:5%;">
+                    <div>
+                        Interior Painting
+                        <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;"></div>
+                    </div>
+                </div>
+                <div>
+                    At Alban Building & Remodeling Inc, we offer professional painting services that can reinvigorate your home's interior. We can make small adjustments to your existing style or give your room a brand new look. Our team prepares the space properly to maximize the lasting effects of our services and to make the most of your investment.
+                    <ul style="margin: 0;">
+                        <li>Full Room Painting</li>
+                        <li>Two Tone Painting</li>
+                        <li>Thorough Preparation</li>
+                        <li>Detail Work</li>
+                    </ul>
+                </div>
+                <!-- Slideshow container -->
+                <div class="slideshow-container">
+                    
+                    <!-- Full-width images with number and caption text Hardwood-->
+                    <div class="mySlides fade">
+                        <div class="numbertext">1 / 7</div>
+                        <img src="resources/Interior-Painting-Caro-01-min.jpg" style="width:100%">
+                            <div class="text">Caption Text</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">2 / 7</div>
+                        <img src="resources/Interior-Painting-Caro-2-min.jpg" style="width:100%">
+                            <div class="text">Caption Two</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">3 / 7</div>
+                        <img src="resources/Interior-Painting-Caro-03-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">4 / 7</div>
+                        <img src="resources/Interior-Painting-Caro-04-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">5 / 7</div>
+                        <img src="resources/Interior-Painting-Caro-05-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    <div class="mySlides fade">
+                        <div class="numbertext">6 / 7</div>
+                        <img src="resources/Interior-Painting-Caro-06-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <div class="numbertext">7 / 7</div>
+                        <img src="resources/Interior-Painting-Caro-07-min.jpg" style="width:100%">
+                            <div class="text">Caption Three</div>
+                    </div>
+                    
+                    
+                    
+                    <!-- Next and previous buttons -->
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                    
+                    <br>
+                    </br>
+                    
+                    <!-- The dots/circles -->
+                    <div style="text-align:center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <span class="dot" onclick="currentSlide(6)"></span>
+                        <span class="dot" onclick="currentSlide(7)"></span>
+                    </div>
+                </div>
+                <!--End Slideshow container-->
+            </section>
+            <!--            <div style="background:linear-gradient(0deg, #0a2620 0%,rgba(0,0,0,0.25) 100%),url(resources/CTA-Test-2-min.jpg);">-->
+            <!--Get Started-->
+            <section class="get-started" id="get-started"></section>
+        </main>
+        <!--End Get Started-->
+        
+        <!--Footer-->
+        <footer id="footer" class="footer"></footer>
+        <!--End Footer-->
+        <!--Footer Banner-->
+        <div id="footer-banner"></div>
+        <!--Footer Banner-->
+    </body>
+</html>
+

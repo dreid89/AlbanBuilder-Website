@@ -1,0 +1,43 @@
+<!--Header-->
+<div>
+    <style>
+        .header {
+            position: sticky;
+            top: 0;
+            padding-top:calc(0.5 * env(safe-area-inset-top));
+            left: 0;
+            right: 0;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 2vw;
+            color: green;
+            background-color: white;
+            width: 100%;
+            z-index:1000;
+            margin: 0;
+            
+        }
+        .logo img {
+            height: 3rem;
+            width: auto;
+        }
+        .menu-icon.hidden {
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+    </style>
+    <div class="header">
+        <div class="menu-icon hidden" onclick="toggleNavigationMenu()">
+            <svg width="32" height="32" fill="#000000" viewBox="0 0 256 256">
+                <use href="#menu"/>
+            </svg>
+        </div>
+        <div class="logo">
+            <img src="resources/Alban-Logo.png" alt="Alban Logo"/>
+        </div>
+    </div>
+</div>
+<!--End Header-->

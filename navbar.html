@@ -1,0 +1,110 @@
+<!--Navigation Bar-->
+<div>
+    <style>
+        .navbar[collapsed="false"] {
+            height:100%;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .navbar[collapsed="true"]{
+            display: none;
+            width: 100%;
+            flex-direction: column;
+            padding-left: 1em;
+        }
+        .navbar[collapsed="true"] .dropdown-container {
+            display: block;
+        }
+        
+        .navbar[collapsed="false"] .dropdown-container {
+            position: relative;
+            display: flex;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top:100%;
+            cursor: pointer;
+            width: 100%;
+        }
+        .navbar[collapsed="false"] .dropdown-container:hover .dropdown-content {
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            
+        }
+        .navbar[collapsed="true"] .dropdown-container:hover .dropdown-content {
+            display: block;
+            position: relative;
+        }
+        .dropdown-content .dropdown-link:hover {
+            background: gray;
+        }
+        .dropdown-link:hover {
+            color: var(--green);
+            cursor: pointer;
+        }
+        
+        /*Show text without underline*/
+        .dropdown-link {
+            font-size:1rem;
+            line-height:1.5rem;
+            display: block;
+            color: black;
+            text-decoration:none;
+            white-space: nowrap;
+            transition: background-color 0.3s;
+        }
+        
+        
+    </style>
+    <div class="navbar" collapsed="false">
+        <!--Home-->
+        <div class="dropdown-container">
+            <div class="dropdown-button">
+                <a href="Home" class="dropdown-link text-font-tertiary text-color-secondary uppercase">
+                    Home
+                </a>
+            </div>
+        </div>
+        <!--Interior Services-->
+        <div class="dropdown-container">
+            <div class="dropdown-button">
+                <a href="InteriorServices" class="dropdown-link text-font-tertiary text-color-secondary uppercase">
+                    Interior Services ▼
+                </a>
+            </div>
+            <div class="dropdown-content background-color-secondary">
+                <a href="InteriorServices#kitchensandbathrooms" class="dropdown-link">Kitchens & Bathrooms</a>
+                <a href="InteriorServices#hardwoodflooring" class="dropdown-link">Hardwood Flooring</a>
+                <a href="InteriorServices#finishedbasements" class="dropdown-link">Finished Basements</a>
+                <a href="InteriorServices#trimandcabinetry" class="dropdown-link">Trim & Cabinetry</a>
+                <a href="InteriorServices#interiorpainting" class="dropdown-link">Interior Painting</a>
+            </div>
+        </div>
+        <!--Exterior Services-->
+        <div class="dropdown-container">
+            <div class="dropdown-button">
+                <a href="ExteriorServices" class="dropdown-link text-font-tertiary text-color-secondary uppercase">
+                    Exterior Services ▼
+                </a>
+            </div>
+            <div class="dropdown-content background-color-secondary">
+                <a href="ExteriorServices#decksandrailings" class="dropdown-link">Decks & Railings</a>
+                <a href="ExteriorServices#sidingwindowsanddoors" class="dropdown-link">Siding, Windows, & Doors</a>
+                <a href="ExteriorServices#exteriorpainting" class="dropdown-link">Exterior Painting</a>
+                <a href="ExteriorServices#icedamrepair" class="dropdown-link">Ice Dam Repair</a>
+            </div>
+        </div>
+        <!--Contact Us-->
+        <div class="dropdown-container">
+            <div class="dropdown-button">
+                <a href="Contact.html" class="dropdown-link text-font-tertiary text-color-secondary uppercase">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!--End Navigation Bar-->

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+        <!--        <meta http-equiv="refresh" content="0; url=home.html">-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+        <meta name="theme-color" content="#0b2621"/>
+        <title>Alban Building - Home</title>
+        <!--Scripts-->
+        <script src="sources/app.js"> </script>
+        <!--        <script src="sources/slider.js" defer> </script>-->
+        <script>
+            fetch("header.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("header").innerHTML = data);
+            
+            fetch("navbar.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("navbar").innerHTML = data);
+            
+            fetch("banner.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("banner").innerHTML = data);
+            
+            fetch("footer.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("footer").innerHTML = data);
+            
+            fetch("symbols.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("symbols").innerHTML = data);
+            
+            fetch("get-started.html")
+            .then(res => res.text())
+            .then(data => document.getElementById("get-started").innerHTML = data);
+        </script>
+        <!--End Scripts-->
+        <!--Local Styles-->
+        <link rel="icon" href="resources/Alban-Favicon.png" type="image/icon type"/>
+        <link rel="stylesheet" href="styles/style.css"/>
+        <link rel="stylesheet" href="styles/slider.css"/>
+        <!--End Local Styles-->
+        <!--Imported Styles-->
+        <link href="https://fonts.googleapis.com/css2?family=Baskervville&display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+            <!--End Imported Styles-->
+    </head>
+    <body>
+        <!--Symbols-->
+        <div id="symbols"></div>
+        <!--End Symbols-->
+        <!--Banner-->
+        <div id="banner"></div>
+        <!--End Banner-->
+        <!--Header and Navigation-->
+        <header class="header" style="justify-content:space-between; padding-inline:8%;">
+            <div id="header">
+            </div>
+            <nav id="navbar">
+            </nav>
+        </header>
+        <!--End Header and Navigation-->
+        <main>
+            <!--Catchphrase-->
+            <section class="background-image" style="display: flex; flex-wrap: wrap; flex-direction: column; align-items: center; background-image: url('resources/Home-Request-Background.jpg'); width: 100%; padding: 3% 5%; overflow: hidden;">
+                <div>
+                    <div style="display: flex; flex-direction: column; 
+                    color: white; 
+                    padding: 5% 2%; 
+                    background-color: rgba(0, 0, 0, 0.7); 
+                    margin: 0 auto;">
+                    
+                    <h2 class="text-font-primary">
+                        Craftsmanship & Integrity
+                    </h2>
+                    
+                    <img style="display: block; margin: 0 auto; width: 50%; padding: 5%;" src="resources/Divider.png"/>
+                    
+                    <div style="text-align: center; margin: 0 auto; display: flex; flex-wrap: wrap; font-size: clamp(1.3rem, 1.75vw, 3rem); font-family: 'Baskervville'; padding: 0% 0% 5%;">
+                        Over 35 Years of Reliability, Professionalism, and Quality Work
+                    </div>
+                    
+                    <button style="max-width:60%; background-color:rgba(66,97,69,1); color: white; padding: 1.5% 5%; border: none; border-radius: .2rem; cursor: pointer; margin: 0 auto; margin-top: 1vw; font-size: clamp(.75rem, 1vw, 32rem); 
+                           font-family: 'Karla'; 
+                           text-transform: uppercase; font-weight: 600; 
+                           flex-wrap: no-wrap;">
+                           Request An Estimate
+                    </button>
+                    </div>
+                </div>
+            </section>
+            <!--End Catchphrase-->
+            <!-- Landing-->
+            <section class="landing">
+                <div style="max-height: 50vh; overflow: hidden; display: flex; justify-content: center;">
+                    <img style="object-fit:contain" src="resources/Home-Main-Tri-3-min.png" />
+                </div>
+                <span class="text-font-secondary">
+                    Serving Central MA and Greater Boston Since 1985
+                </span>
+                <span class="text-font-tertiary">
+                    Alban Building and Remodeling, based out of Westborough, Massachusetts has been proudly serving the Central Massachusetts and Greater Boston area for over 35 years. We specialize in home remodeling projects, repairs, antique restoration work, and much more. Fully licensed, insured and certified.
+                </span>
+                
+                
+                <div style="display:flex; justify-content:center; gap: 2em; align-items:center;">
+                    <button class="button">
+                        Interior Overview
+                    </button>
+                    <button class="button">
+                        Exterior Overview
+                    </button>
+                </div>
+            </section>
+            <!--End Landing-->
+            <!--Interior Overview-->
+            <section class="interior-overview" style="padding:5% 10% 0% 10%;">
+                <div class="services-header">
+                    <div class="text-font-secondary services-header-name">
+                        Interior Building & Remodeling Services
+                    </div>
+                    <div class="text-font-tertiary">
+                        Our dedicated team has decades of experience executing on detailed plans with meticulous prep work. Known for our extraordinary craftsmanship, we’ve completed projects from finish trim to entire bathroom and kitchen remodels, all with the mindset of careful planning and attention to detail.
+                    </div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap;gap:5%;">
+                    <div class="Services">
+                        <div class="image-zoom-wrapper">
+                            <img src="resources/Kitchens-Baths-Caro-1-B-min.jpg"/>
+                        </div>
+                        <div class="services-description text-font-tertiary" style="text-align:left;padding:0;">
+                            Kitchens & Baths
+                            <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;">
+                            </div>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            From new vanities to custom cabinetry, our skilled team can make your dream kitchen or bath a reality.
+                        </div>
+                    </div>
+                    <div class="Services">
+                        <div class="image-zoom-wrapper">
+                            <img src="resources/Hardwood-Flooring-Services-1-min.jpg"/>
+                        </div>
+                        <a href="InteriorServices#HardwoodFlooring" class="services-description text-font-tertiary" style="text-align:left;padding:0;">
+                            Hardwood Flooring
+                            <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;">
+                            </div>
+                        </a>
+                        <div class="services-description text-font-tertiary" style="text-align:left;padding:0;">
+                            We install beautiful hardwood flooring in a variety of styles and materials with attention to detail and precision.
+                        </div>
+                    </div>
+                    <div class="Services">
+                        <div class="image-zoom-wrapper">
+                            <img src="resources/Finished-Basements-Caro-2-min.jpg"/>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Finished Basements
+                            <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;">
+                            </div>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Our team can effectively double your living space with our framing and finished basement services.
+                        </div>
+                    </div>
+                    <div class="Services">
+                        <div class="image-zoom-wrapper">
+                            <img src="resources/Finish-Trim-Cabinetry-Caro-2-min.jpg"/>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Trim & Cabinetry
+                            <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;">
+                            </div>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            From the perfect detail on your baseboards to elaborate custom cabinetry, we do it all.
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--End Interior Overview-->
+            <!--Exterior Overview-->
+            <section calss="exterior-overview" style="padding:5% 10% 0% 10%;">
+                <div class="services-header">
+                    <div class="text-font-secondary services-header-name">
+                        Exterior Building & Remodeling Services
+                    </div>
+                    <div class="text-font-tertiary">
+                        We can also work with you to repair or upgrade your home with our quality exterior services. From a new set of windows to custom decks and railings, our exterior home projects are always extensively planned to suit our clients’ needs with exact precision.
+                    </div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap;gap:5%;">
+                    <div class="Services">
+                        <div class="image-zoom-wrapper">
+                            <img src="resources/Decks-Building-Caro-8-min.jpg"/>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Decks & Railings
+                            <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;">
+                            </div>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Our team can build a custom deck perfectly suited to your home with different styles and materials.
+                        </div>
+                    </div>
+                    <div class="Services">
+                        <div class="image-zoom-wrapper">
+                            <img src="resources/Home-Windows-Siding-Doors-min.jpg"/>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Siding & Windows
+                            <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;">
+                            </div>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            We use the top brands and materials to complete our remarkable exterior remodeling projects.
+                        </div>
+                    </div>
+                    <div class="Services">
+                        <div class="image-zoom-wrapper">
+                            <img src="resources/Exterior-Painting-Home-min.jpg"/>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Exterior Painting
+                            <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;">
+                            </div>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Our experienced team offers professional painting services to transform your home inside and out.
+                        </div>
+                    </div>
+                    <div class="Services">
+                        <div class="image-zoom-wrapper">
+                            <img src="resources/Ice-Dam-Caro-3-min.jpg"/>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Ice Dam Repairs
+                            
+                            <div style="width:100%;border-top:2px solid var(--gray); margin:0 auto;">
+                            </div>
+                        </div>
+                        <div class="text-font-tertiary services-description" style="text-align:left;padding:0;">
+                            Our ice dam repair services aim to protect your home from damage and maintain its structural integrity during the harsh New England Winters.
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--End Exterior Overview-->
+            
+            <!--Principles-->
+            <section class="principles" id="principles">
+                <div style="align-items:left; transition: transform 0.4s ease; transform-origin: center center; transform:scale(1.5); object-fit:cover;">
+                    <div style="border-radius:0 100vw 100vw 0;overflow:hidden;max-width:80%;">
+                        <img src="resources/Siding-Windows-Doors-Caro-4-min.jpg" style="object-fit:cover;display:block;"/>
+                    </div>
+                </div>
+                <div style="flex:1;display:flex;align-items:center;justify-content:center; padding: 0 5%; flex-direction:column;">
+                    <div class="text-font-primary">
+                        A Company Built On
+                    </div>
+                    <div class="text-font-secondary" style="font-size: clamp(1rem, 2vw, 3rem); padding-bottom:5%;">
+                        Integrity & Meaningful Relationships
+                    </div>
+                    <div style="width:25%;border-top:2px solid #cfb562; margin:0 auto;">
+                    </div>
+                    <div style="display:flex; align-items:stretch;">
+                        <div style="display:flex; align-items:center; margin:0 15px;">
+                            <div style="width:2px; background:#cfb562; height:80%;"></div>
+                        </div>
+                        <div class="text-font-tertiary">
+                            “The company’s goal is to nurture lasting relationships by earning and retaining the trust of each of our clients. Every project with every client is guided by integrity, professionalism and dependability. Each assignment we undertake is tailored to meet the needs of the client and provide the highest value possible.”
+                        </div>
+                    </div>
+                    <div class="text-font-secondary" style="font-size: clamp(1rem, 2vw, 3rem);">
+                        - Ron LeBlanc
+                        <span style="color: #cfb562;">•</span>
+                        President
+                    </div>
+                </div>
+            </section>
+            <!--End Principles-->
+            
+            <!--Get Started-->
+            <section class="get-started" id="get-started"></section>
+            <!--End Get Started-->
+        </main>
+        <!--Footer-->
+        <footer id="footer" class="footer"></footer>
+        <!--End Footer-->
+        
+    </body>
+</html>

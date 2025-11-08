@@ -1,0 +1,52 @@
+<!--need to define font-->
+<div class="banner" style="background-color:var(--paper);">
+    <style>
+        :root {
+            --gray:#747474;
+	        --paper:#f2efe8;
+            --white:#ffffff;
+        }
+        .contact-bar {
+            display: flex;
+            flex-wrap: wrap;
+            width:100%;
+            justify-content: center;
+            place-content: center;
+            font-family: 'Mulish', sans-serif;
+            font-size: 15px;
+            color: var(--gray);
+            margin: 0 auto;
+            padding-block: 0.75em;
+            gap: 50%;
+            
+        }
+
+        .contact-link {
+            display: inline-block;
+            align-items: center;
+            gap: 0.5em;
+            text-decoration: none;
+            color: inherit;
+            white-space:nowrap;
+            flex: 0 0 auto;
+        }
+        .banner-icon {
+            fill:var(--gray);
+            width: 1.5em;
+            height: 1.5em;
+            vertical-align: middle;
+        }
+		
+    </style>
+    <div class="contact-bar">
+        <a href="mailto:info@albanbuilder.com" class="contact-link">
+            Call Today: 508-439-9197
+            </a>
+        <a href="mailto:info@albanbuilder.com" class="contact-link">
+            <svg class="banner-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+                <use href="#email"/>
+            </svg>
+            info@albanbuilder.com
+        </a>
+    </div>
+</div>
